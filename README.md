@@ -4,11 +4,13 @@ Windows companion for the PC Controller Wear OS app.
 
 ## Download
 
-**[Download Windows Server](https://github.com/userskcz/PC-Controller-Downloads/releases/download/v1.6.33/PC-Server-Setup.exe)**
+**[Download Windows Server](https://github.com/userskcz/PC-Controller-Downloads/releases/download/v1.6.34/PC-Server-Setup.exe)**
 
-Windows x64 · version **1.6.33** · EXE **138,602,195 bytes**.
+Windows x64 · version **1.6.34** · EXE **138,610,376 bytes**.
 
-[Release notes and SHA-256](https://github.com/userskcz/PC-Controller-Downloads/releases/tag/v1.6.33) · [All releases](https://github.com/userskcz/PC-Controller-Downloads/releases)
+Already have PC Server? [Download the standalone Unlock 1.6.2 installer](https://github.com/userskcz/PC-Controller-Downloads/releases/download/v1.6.34/PCController-Unlock-Setup-1.6.2.exe).
+
+[Release notes and SHA-256](https://github.com/userskcz/PC-Controller-Downloads/releases/tag/v1.6.34) · [All releases](https://github.com/userskcz/PC-Controller-Downloads/releases)
 
 ## Connect your watch
 
@@ -26,7 +28,7 @@ Wake-on-LAN requires compatible hardware and configuration. Camera control may r
 SHA-256 for `PC-Server-Setup.exe`:
 
 ```text
-da9abf9dc8c7e66ae7f113f1b0bd0f883419264a876c6af5bd7d03bcf54b433d
+0d52570fbebd93b409a2c0c12c013bcd2911b8ec0313009412a9ce4d885ac446
 ```
 
 PowerShell:
