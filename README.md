@@ -1,6 +1,8 @@
 # PC Controller — Windows Server
 
-![PC Server editions. Full EXE available on GitHub; Microsoft Store MSIX planned.](docs/editions.gif)
+[![PC Server editions. Full EXE available on GitHub; Microsoft Store MSIX planned.](docs/editions.gif)](https://userskcz.github.io/PC-Controller-Downloads/)
+
+**[Compare PC Server editions](https://userskcz.github.io/PC-Controller-Downloads/)**
 
 Windows companion for the PC Controller Wear OS app.
 
