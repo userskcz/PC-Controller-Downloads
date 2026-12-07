@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="description" content="Choose between the full PC Server installer and the planned Microsoft Store edition for PC Controller on Wear OS.">
+  <meta name="theme-color" content="#101216">
+  <meta property="og:title" content="PC Server for Windows">
+  <meta property="og:description" content="Compare the full EXE and the planned Microsoft Store edition.">
+  <title>Download PC Server for Windows</title>
+  <link rel="icon" href="icon.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      --base: #101216;
+      --text: #f5f7fa;
+      --muted: #b2bac7;
+      --line: #353c46;
+      --accent: #caff72;
+      --surface: #181c22;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--base); color: var(--text); }
+    .wrap { width: min(100% - 3rem, 64rem); margin-inline: auto; }
+    a { color: inherit; text-underline-offset: .24em; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+    .skip { position: absolute; top: .7rem; left: 1rem; transform: translateY(-200%); }
+    .skip:focus { transform: none; }
+    header { border-bottom: 1px solid #282d35; }
+    .top { display: flex; min-height: 4.25rem; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand { display: flex; align-items: center; gap: .65rem; font-weight: 650; }
+    .brand img { border-radius: .45rem; }
+    .source { color: var(--muted); font-size: .9rem; }
+    .hero {
+      min-height: calc(100svh - 4.25rem);
+      display: grid;
+      align-items: center;
+      padding-block: clamp(2rem, 8vh, 6rem);
+      background: radial-gradient(ellipse at 79% 28%, #202a20, transparent 47%);
+    }
+    h1 { font-size: clamp(2.65rem, 7.1vw, 5.7rem); line-height: .99; letter-spacing: -.065em; margin: 0; }
+    .intro { color: var(--muted); line-height: 1.45; margin: .9rem 0 1.65rem; }
+    .editions { display: grid; grid-template-columns: 1fr 1fr; gap: .85rem; }
+    article { display: flex; flex-direction: column; min-width: 0; padding: clamp(1rem, 3vw, 1.75rem); border: 1px solid var(--line); border-radius: 1rem; background: var(--surface); }
+    article.full { border-color: #788e54; background: #232c22; }
+    .meta { color: var(--muted); margin: 0; font-size: .875rem; font-weight: 600; }
+    .full .meta { color: var(--accent); }
+    h2 { margin: .38rem 0; font-size: clamp(1.4rem, 3.3vw, 2.1rem); line-height: 1.1; letter-spacing: -.038em; }
+    .features { color: #d4dce6; line-height: 1.45; margin: .45rem 0 1.15rem; }
+    .button, .status { align-self: flex-start; margin-top: auto; display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 650; }
+    .button { text-decoration: none; color: #19220f; background: var(--accent); padding-inline: 1rem; border-radius: .55rem; transition: transform .16s ease, background .16s ease; }
+    .button:hover { transform: translateY(-2px); background: #dcffa2; }
+    .button:active { transform: translateY(1px); }
+    .status { color: var(--muted); }
+    .release { margin: 1.05rem 0 0; font-size: .9rem; line-height: 1.5; color: var(--muted); }
+    .signal { display: block; width: 3.5rem; height: .2rem; margin-bottom: 1.15rem; border-radius: 1rem; background: var(--accent); transform-origin: left; animation: signal-in .6s .12s both; }
+    [data-enter] { animation: enter .45s both; }
+    @keyframes enter { from { opacity: 0; transform: translateY(.4rem); } to { opacity: 1; transform: none; } }
+    @keyframes signal-in { from { transform: scaleX(.15); } to { transform: scaleX(1); } }
+    @media (max-width: 37rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .top { min-height: 3.65rem; }
+      .hero { min-height: calc(100svh - 3.65rem); align-items: start; }
+      .editions { grid-template-columns: 1fr; gap: .65rem; }
+      .features { margin: .4rem 0 .6rem; }
+      .intro { margin-bottom: 1.1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#downloads">Skip to downloads</a>
+  <header>
+    <div class="wrap top">
+      <div class="brand"><img src="icon.png" alt="" width="32" height="32">PC Controller</div>
+      <a class="source" href="https://github.com/userskcz/PC-Controller-Downloads">GitHub</a>
+    </div>
+  </header>
+  <main id="downloads">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap" data-enter>
+        <span class="signal" data-moment="line-carries-colour" aria-hidden="true"></span>
+        <h1 id="title">PC Server for Windows</h1>
+        <p class="intro">Control your Windows x64 PC from your Wear OS watch.</p>
+        <div class="editions">
+          <article class="full" aria-labelledby="full-title">
+            <p class="meta">Available on GitHub · EXE</p>
+            <h2 id="full-title">Full version</h2>
+            <p class="features">Core controls, Windows Unlock, start with Windows, and camera and microphone controls.</p>
+            <a class="button" href="https://github.com/userskcz/PC-Controller-Downloads/releases/download/v1.6.34/PC-Server-Setup.exe">Download Windows EXE</a>
+          </article>
+          <article aria-labelledby="store-title">
+            <p class="meta">Microsoft Store · MSIX</p>
+            <h2 id="store-title">Store version</h2>
+            <p class="features">Media, volume, windows, presentations, Air Mouse, PC monitoring and locking.</p>
+            <span class="status">Planned</span>
+          </article>
+        </div>
+        <p class="release"><a href="https://github.com/userskcz/PC-Controller-Downloads/releases/tag/v1.6.34">Release notes and SHA-256</a> · Unlock requires Windows and Bluetooth setup.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
