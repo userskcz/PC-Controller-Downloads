@@ -50,11 +50,12 @@
     .full .meta { color: var(--accent); }
     h2 { margin: .38rem 0; font-size: clamp(1.4rem, 3.3vw, 2.1rem); line-height: 1.1; letter-spacing: -.038em; }
     .features { color: #d4dce6; line-height: 1.45; margin: .45rem 0 1.15rem; }
-    .button, .status { align-self: flex-start; margin-top: auto; display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 650; }
+    .button, .status { align-self: flex-start; margin-top: auto; display: inline-flex; flex-direction: column; justify-content: center; gap: .14rem; min-height: 3.6rem; max-width: 100%; padding-block: .55rem; font-weight: 650; }
+    .action-note { font-size: .875rem; line-height: 1.3; font-weight: 500; }
     .button { text-decoration: none; color: #19220f; background: var(--accent); padding-inline: 1rem; border-radius: .55rem; transition: transform .16s ease, background .16s ease; }
     .button:hover { transform: translateY(-2px); background: #dcffa2; }
     .button:active { transform: translateY(1px); }
-    .status { color: var(--muted); }
+    .status { color: var(--muted); padding-inline: 1rem; border: 1px solid var(--line); border-radius: .55rem; }
     .release { margin: 1.05rem 0 0; font-size: .9rem; line-height: 1.5; color: var(--muted); }
     .signal { display: block; width: 3.5rem; height: .2rem; margin-bottom: 1.15rem; border-radius: 1rem; background: var(--accent); transform-origin: left; animation: signal-in .6s .12s both; }
     [data-enter] { animation: enter .45s both; }
@@ -92,16 +93,21 @@
             <p class="meta">GitHub · EXE · 1.6.34 prerelease</p>
             <h2 id="full-title">Full version</h2>
             <p class="features">Core controls, Windows Unlock, start with Windows, and camera and microphone controls.</p>
-            <a class="button" href="https://github.com/userskcz/PC-Controller-Downloads/releases/download/v1.6.34/PC-Server-Setup.exe">Download Windows EXE</a>
+            <a class="button" href="https://github.com/userskcz/PC-Controller-Downloads/releases/download/v1.6.34/PC-Server-Setup.exe">
+              <span>Download Windows EXE</span>
+              <span class="action-note">Unsigned · SmartScreen or antivirus may warn</span>
+            </a>
           </article>
           <article aria-labelledby="store-title">
             <p class="meta">Microsoft Store · MSIX</p>
             <h2 id="store-title">Store version</h2>
             <p class="features">Media, volume, windows, presentations, Air Mouse, PC monitoring and locking.</p>
-            <span class="status">Planned</span>
+            <div class="status">
+              <span>Planned · Signed by Microsoft</span>
+              <span class="action-note">No Unlock, autostart, or camera and mic controls</span>
+            </div>
           </article>
         </div>
-        <p class="release"><strong>Unsigned EXE.</strong> Windows SmartScreen or your antivirus may show a warning. If the file is blocked, keep protection enabled, compare its SHA-256 with the release checksum below, and report the detection.</p>
         <p class="release"><a href="https://github.com/userskcz/PC-Controller-Downloads/releases/tag/v1.6.34">Release notes and SHA-256</a> · Unlock requires Windows and Bluetooth setup.</p>
       </div>
     </section>
